@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="tl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Heatwave Info Hub — Red, Yellow & Orange Theme</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffb347, #ffcc33, #ff6f61);
+      background-attachment: fixed;
+      color: #333;
+      line-height: 1.8;
+      font-size: 1.3rem;
+    }
+    header {
+      background: url('pic.jpg') center/cover no-repeat;
+      padding: 9rem 2rem;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 94, 0, 0.55);
+    }
+    header h1, header p {
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      font-size: 4.5rem;
+      margin: 0;
+      font-weight: 800;
+      color: #fff176;
+      text-shadow: 3px 3px 8px rgba(0,0,0,0.4);
+    }
+    header p {
+      font-size: 1.8rem;
+      margin-top: 1rem;
+      color: #ffe0b2;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      background: linear-gradient(90deg, #ff7043, #ffa726, #ffeb3b);
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      text-decoration: none;
+      font-weight: 700;
+      color: #fff;
+      background: rgba(255, 87, 34, 0.7);
+      padding: 0.7rem 1.3rem;
+      border-radius: 12px;
+      font-size: 1.2rem;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: #ff5722;
+      color: #fff176;
+    }
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: rgba(255, 224, 178, 0.7);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    h2 {
+      color: #e65100;
+      font-size: 2.3rem;
+      margin-bottom: 1rem;
+    }
+    h3 {
+      color: #ef6c00;
+      font-size: 1.6rem;
+      margin-top: 1.2rem;
+    }
+    ul li {
+      margin-bottom: 0.5rem;
+    }
+    .heat-index {
+      display: grid;
+      gap: 1rem;
+    }
+    .heat-card {
+      background: linear-gradient(135deg, #ffcc80, #ff8a65);
+      padding: 1rem;
+      border-radius: 12px;
+      color: #fff;
+      font-weight: 600;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .danger {
+      background: linear-gradient(135deg, #ff7043, #d32f2f);
+    }
+    .extreme-danger {
+      background: linear-gradient(135deg, #f44336, #b71c1c);
+    }
+    .extreme-caution {
+      background: linear-gradient(135deg, #ffb300, #f57c00);
+    }
+    .caution {
+      background: linear-gradient(135deg, #fff176, #fbc02d);
+      color: #333;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #e65100;
+      color: #fff;
+      font-size: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌞 HEATWAVE 🌞</h1>
+    <p>Matinding init ng panahon at paano ito malalampasan</p>
+  </header>
+
+  <nav>
+    <a href="#heatwave">Heatwave</a>
+    <a href="#heatindex">Heat Index Level</a>
+    <a href="#gawin">Mga Maaaring Gawin</a>
+    <a href="#dapat">Mga Dapat Gawin</a>
+  </nav>
+
+  <section id="heatwave">
+    <h2>Ano ang Heatwave?</h2>
+    <p>Ang heatwave ay isang mahabang panahon ng matinding init ng panahon na mas mataas kaysa karaniwang temperatura sa isang lugar.</p>
+  </section>
+
+  <section id="heatindex">
+    <h2>Heat Index Level</h2>
+    <div class="heat-index">
+      <div class="heat-card caution">⚠️ Caution (27°C–32°C): Posibleng makaranas ng pagkapagod.</div>
+      <div class="heat-card extreme-caution">🔥 Extreme Caution (32°C–41°C): Heat cramps at heat exhaustion ay posible.</div>
+      <div class="heat-card danger">🚨 Danger (41°C–54°C): Malubhang epekto gaya ng heat stroke.</div>
+      <div class="heat-card extreme-danger">☠️ Extreme Danger (54°C pataas): Mataas ang panganib ng heat stroke.</div>
+    </div>
+  </section>
+
+  <section id="gawin">
+    <h2>Ano ang Maaaring Gawin?</h2>
+    <ul>
+      <li>💧 Uminom ng sapat: 7-8 baso ng tubig araw-araw; iwasan ang soft drinks, kape, tsaa, at alkohol; puwede ang juice na may electrolytes.</li>
+      <li>❄️ Manatiling malamig: magpalamig (cold shower, basang tuwalya), pumunta sa malamig na lugar.</li>
+      <li>👕 Magsuot ng angkop na damit: magaan, maluwag, at maliwanag ang kulay; magsuot ng sumbrero o payong.</li>
+      <li>🏠 Panatilihing malamig ang bahay: isara ang kurtina, iwasang gumamit ng oven, gumamit ng bentilador/AC, o pumunta sa cooling centers.</li>
+      <li>🧰 Maghanda ng emergency kit: tubig, ORS sachets, thermometer, tuwalya, battery-operated fan/misting device, checklist ng sintomas, contact list para sa tulong.</li>
+      <li>🐶 Huwag iwan ang mga alagang hayop sa sasakyan o mainit na lugar; siguraduhing may sapat silang tubig.</li>
+    </ul>
+  </section>
+
+  <section id="dapat">
+    <h2>Ano ang Dapat Gawin?</h2>
+    <ul>
+      <li>📍 Magplano ng ligtas na lugar ng pagpapalamig (mall, library, cooling center) bilang kanlungan sa pinakamainit na oras.</li>
+      <li>👨‍👩‍👧‍👦 Regular na i-check ang mga kasapi ng pamilya lalo na ang matatanda, buntis, at bata kung sila ay hydrated at nasa ligtas na kondisyon.</li>
+      <li>🚑 Kung may sintomas ng heat stroke (hilo, pagsusuka, pamumutla, mabilis na tibok ng puso):
+        <ul>
+          <li>Dalhin agad sa malamig na lugar.</li>
+          <li>Painumin ng tubig.</li>
+          <li>Tawagan ang pinakamalapit na ospital o health center.</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Heatwave © 2025 — Ingat palagi sa matinding init! 🌞</p>
+  </footer>
+</body>
+</html>
